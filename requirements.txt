@@ -1,0 +1,7 @@
+numpy>=1.24
+pandas>=2.0
+matplotlib>=3.7
+# optional, for real tickers (needs network):
+# yfinance>=0.2
+# for tests:
+# pytest>=7.0

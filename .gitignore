@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+data/results.csv
+data/equity_curves.png
+.venv/
+.DS_Store
